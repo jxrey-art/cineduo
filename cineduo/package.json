@@ -1,0 +1,11 @@
+{
+  "name": "cineduo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node --env-file=.env dev-server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
